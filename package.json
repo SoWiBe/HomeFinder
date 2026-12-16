@@ -1,0 +1,20 @@
+{
+  "name": "homefinder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Агрегатор актуальных объявлений об аренде квартир с Telegram Mini App",
+  "scripts": {
+    "dev": "pnpm -r --parallel --if-present dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
